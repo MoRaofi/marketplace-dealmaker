@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+hunts.json
+deals.jsonl
+lessons.json
+Lessons.md
+.DS_Store
